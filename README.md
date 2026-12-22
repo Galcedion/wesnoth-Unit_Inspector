@@ -7,7 +7,7 @@ Modification for Battle for Wesnoth. Show unit details and adjust them.
 Unit Inspector is a modification that displays stats of the selected unit and allows the user to change these stats. It is available as an entry in the right-click menu.
 
 Currently adjustable:
-- change current and max HP, EP, Movement
+- change current and max HP, EP, Movement, Attacks
 - change unit position and vision
 - rename unit, switch gender, leader status and side
 - set various stati
